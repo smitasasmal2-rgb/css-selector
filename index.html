@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css selrctor</title>
+    <style>
+        div{
+            width: 200px;
+            height: 200px;
+            background: red;
+            font-weight: bold;
+        }
+        span#a1{
+            display: block;
+            width: 200px;
+            height: 200px;
+            background: blue;
+            font-weight: bold;
+        }
+        span.b1{
+            display: block;
+            width: 200px;
+            height: 200px;
+            background: peru;
+            font-weight: bold;
+        }
+        a[href="https://oklabs.in"]{
+            display: block;
+            width: 200px;
+            height: 200px;
+            background: greenyellow;
+            font-weight: bold;
+        }
+        *{
+            border: 10px solid black;
+        }
+        div,span#a1,span.b1, a[href="https://oklabs.in"]{
+            display: inline-block;
+        }
+        h1::after{
+            content:url("https://cdn.pixabay.com/animation/2024/04/05/15/10/15-10-39-863_512.gif");
+        }
+        div#c1:hover{
+            background: yellow;
+        }
+
+
+
+
+    </style>
+</head>
+<body>
+    <div>element selector</div>
+    <span id="a1">id selector</span>
+    <span class="b1">class selector</span>
+    <a href="https://oklabs.in">attribute selector</a>
+    <h1>pseudo element selector ::</h1>
+    <div id="c1">class selector</div>
+</body>
+</html>
